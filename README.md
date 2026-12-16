@@ -32,9 +32,6 @@
 - [Live Demo](https://ai-career-resume-intelligence-pecwvv54eyylhxvpdapptnp.streamlit.app/)
 - [GitHub Repository](https://github.com/Subasakthi123/AI-Career-Resume-Intelligence)
 
-**2. Smart Vision**
-- Real-time object detection and labeling system.
-- Tech Stack: Python, YOLOv8, OpenCV.
 
 ---
 
